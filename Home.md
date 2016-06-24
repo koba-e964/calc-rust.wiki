@@ -1,4 +1,8 @@
 Necessary functionalities:
 
-if-else
-code generation (llvm?)
+|Functionality|Status|
+|-----|---|
+| if-else | no |
+| function definition| evaluation only |
+|code generation (llvm?)| no |
+
