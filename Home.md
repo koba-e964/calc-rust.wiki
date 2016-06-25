@@ -2,7 +2,7 @@ Necessary functionalities:
 
 |Functionality|Status|
 |-----|---|
-| if-else | no |
+| if-else | ok |
 | function definition| evaluation only |
 |code generation (llvm?)| no |
 
