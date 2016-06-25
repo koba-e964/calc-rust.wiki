@@ -3,6 +3,6 @@ Necessary functionalities:
 |Functionality|Status|
 |-----|---|
 | if-else | ok |
-| function definition| evaluation only |
+| function definition| ok |
 |code generation (llvm?)| no |
 
